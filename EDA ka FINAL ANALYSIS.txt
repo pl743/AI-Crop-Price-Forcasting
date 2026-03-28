@@ -1,0 +1,100 @@
+📊 Tere EDA ka FINAL ANALYSIS (viva-ready)
+✅ 1. Daily Average Trend (BEST GRAPH)
+
+👉 Smooth graph dikh raha hai
+👉 Clear trend:
+
+2023 → moderate
+2024 → increase 📈
+2025 → slight drop
+
+💡 Viva line:
+
+“Daily averaging reduced noise and revealed clear temporal trends.”
+
+✅ 2. Potato Overall Trend
+
+👉 Abhi bhi spikes hai
+👉 Reason:
+
+multiple markets mix
+
+💡 Viva line:
+
+“Aggregated commodity data still shows variability due to multiple markets.”
+
+✅ 3. Potato + Azadpur Market (🔥 BEST GRAPH)
+
+👉 Ye tera strongest graph hai
+
+✔️ Clean trend
+✔️ Seasonal pattern
+✔️ Realistic price movement
+
+💡 Viva line (IMPORTANT):
+
+“Market-level analysis provided the most realistic and usable pattern for prediction.”
+
+✅ 4. Top Crops
+
+👉 Potato & Onion dominate kar rahe hain
+
+💡 Insight:
+
+Dataset biased towards certain crops
+ML me ye important hai
+🧠 FINAL CONCLUSION (EDA)
+
+👉 Tu confidently bol sakta hai:
+
+“EDA showed that aggregated data is noisy, while market-specific analysis provides clear and reliable trends for prediction.”
+
+------------------------------------------------------------------------------------------------
+
+✅ 1. Top Crop = Potato
+
+👉 Dataset me sabse zyada entries potato ki hain
+👉 ML model biased ho sakta hai (important insight 🔥)
+
+✅ 2. Most Expensive State = Tamil Nadu
+
+👉 Waha average price sabse zyada hai
+👉 Regional variation clearly dikhta hai 🌍
+
+✅ 3. Average Price ≈ 2459
+
+👉 Overall market level price
+👉 Baseline value for prediction
+
+🎯 FINAL VIVA STATEMENT (yaad kar le 🔥)
+“EDA helped us identify dominant crops, regional price variations, and overall market trends, which are essential for building a reliable prediction model.”
+
+-----------------------------------------------------------------------------------------
+
+🧠 1. MAE = 99.69 (🔥 EXCELLENT)
+
+👉 Matlab:
+
+Average error ≈ ₹100
+Aur tera avg price ~2400 tha
+
+👉 Iska matlab:
+
+Model kaafi accurate hai 💯
+
+✔️ Ye student project ke liye TOP LEVEL performance hai
+
+💰 2. Prediction bhi aa gaya
+
+👉 Input diya:
+
+Min = 1000
+Max = 1500
+Date info
+
+👉 Output:
+
+~1328
+
+✔️ Bilkul logical result
+“We developed a machine learning model using Linear Regression that predicts crop prices with low error, demonstrating the effectiveness of market-level data.”
