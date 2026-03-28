@@ -6,7 +6,8 @@ import matplotlib.patches as mpatches
 from sklearn.preprocessing import LabelEncoder
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, r2_score
-import xgboost as xgb
+from sklearn.ensemble import RandomForestRegressor
+
 
 # ── Page config ───────────────────────────────────────────
 st.set_page_config(
@@ -102,10 +103,7 @@ def load_and_train():
     X, y = df[features], df['Modal_Price']
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-    model = xgb.XGBRegressor(
-        n_estimators=300, learning_rate=0.05, max_depth=6,
-        subsample=0.8, colsample_bytree=0.8, random_state=42, verbosity=0
-    )
+    model = RandomForestRegressor(n_estimators=100, random_state=42)
     model.fit(X_train, y_train)
 
     y_pred = model.predict(X_test)
@@ -143,6 +141,10 @@ with st.sidebar:
     for crop in sorted(df['Commodity'].unique()):
         emoji = CROP_EMOJI.get(crop, '🌱')
         st.markdown(f"{emoji} {crop}")
+    
+    st.divider()
+    st.markdown("### 📊 Model Comparison")
+    st.image("model_comparison.png", use_container_width=True)
 
 # ── Header ────────────────────────────────────────────────
 st.markdown("""
@@ -254,8 +256,7 @@ if st.button(f"🔍 Predict Price for {CROP_EMOJI.get(commodity,'')} {commodity}
     # Feature importance
     with chart1:
         st.markdown("**What drives this prediction?**")
-        feat_labels = ['Price level','Year','State','Variety','Grade',
-                       'Commodity','Month','Market','District','Price spread']
+        feat_labels = features  
         feat_df = pd.DataFrame({
             'Feature':    feat_labels,
             'Importance': model.feature_importances_

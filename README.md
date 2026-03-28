@@ -59,8 +59,8 @@ Raw Data → Cleaning → EDA → Feature Engineering → Model Training → Eva
 
 | Model | MAE (₹) | R² Score | Training Time |
 |-------|---------|----------|---------------|
-| Linear Regression | ~320 | ~0.61 | Fast |
-| Random Forest | ~140 | ~0.81 | Moderate |
+| Linear Regression | ~94 | ~0.61 | Fast |
+| Random Forest | ~40 | ~0.81 | Moderate |
 | **XGBoost (ours)** | **77.79** | **0.8975** | Moderate |
 
 ### Why XGBoost?
