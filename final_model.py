@@ -1,5 +1,6 @@
 import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.preprocessing import LabelEncoder
@@ -134,3 +135,24 @@ elif diff_pct < -5:
     print(f"📉 SELL NOW — Price may fall by ~{abs(diff_pct):.1f}%")
 else:
     print(f"➡️  NEUTRAL — Price likely stable (±{abs(diff_pct):.1f}%)")
+
+    
+
+# Feature importance
+importance = model.feature_importances_
+feat_df = pd.DataFrame({
+    'Feature': features,
+    'Importance': importance
+}).sort_values('Importance', ascending=True)
+
+# Plot
+fig, ax = plt.subplots(figsize=(8, 5))
+bars = ax.barh(feat_df['Feature'], feat_df['Importance'], color='#4CAF50')
+ax.set_xlabel('Importance Score')
+ax.set_title('What Affects Crop Prices the Most?')
+ax.spines['top'].set_visible(False)
+ax.spines['right'].set_visible(False)
+plt.tight_layout()
+plt.savefig('feature_importance.png', dpi=150)
+plt.show()
+print(feat_df[::-1].to_string(index=False))
